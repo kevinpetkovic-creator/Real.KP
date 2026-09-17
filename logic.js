@@ -1,15 +1,15 @@
-let button = document.querySelector("button")
-let input = document.querySelector("input")
-let list = document.querySelector("ul")
+let klick = 0;
 
-button.addEventListener("click", function() {
-    let text = input.value
-    if(text === "") return
+document.getElementById("bild").addEventListener("click", function() {
+    klick++;
+    this.classList.add("klickad");
 
-    let listItem = document.createElement("li")
-    listItem.innerText = text
-    
-    list.appendChild(listItem)
-    input.value("")
+    setTimeout(function() {
+        document.getElementById("bild").classList.remove("klickad");
+    }, 100);
 
-})
+    document.getElementById("klick").textContent = klick;
+    document.getElementById("ljud").currentTime = 0
+     document.getElementById("ljud").play();
+});
+
