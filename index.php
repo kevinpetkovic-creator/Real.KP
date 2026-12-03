@@ -18,8 +18,8 @@ echo $password;
 <body>
     <form method="post">
         <input type="text" name ="usernme">
-        <input type="password">
+        <input type="password" name="password">
         <button type="submit">logga in</button>
-
+</form>
 </body>
 </html>
