@@ -1,7 +1,7 @@
 <?php
 
 
-$name = Kevin;
+$name = "Kevin";
 
 ?>
 
