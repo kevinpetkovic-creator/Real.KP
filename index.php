@@ -1,7 +1,7 @@
 <?php
 
 
-$name = "Kevin";
+
 
 $index = $_GET["index"];
 
