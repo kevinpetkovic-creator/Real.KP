@@ -1,7 +1,7 @@
 <?php
 
 phpinfo();
-
+echo "hej";
 ?>
 
 <!DOCTYPE html>
