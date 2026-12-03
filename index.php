@@ -1,7 +1,11 @@
 <?php
 
-phpinfo();
-echo "hej";
+
+$value = 1; 
+
+echo $value;
+
+
 ?>
 
 <!DOCTYPE html>
