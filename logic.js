@@ -13,3 +13,4 @@ document.getElementById("bild").addEventListener("click", function() {
      document.getElementById("ljud").play();
 });
 
+    
