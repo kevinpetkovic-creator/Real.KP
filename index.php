@@ -1,9 +1,11 @@
 <?php
 
 
+$username = $_POST["username"];
+$password = $_POST["password"];
 
-
-
+echo $username;
+echo $password;
 ?>
 
 <!DOCTYPE html>
@@ -15,7 +17,7 @@
 </head>
 <body>
     <form method="post">
-        <input type="text">
+        <input type="text" name ="usernme">
         <input type="password">
         <button type="submit">logga in</button>
 
