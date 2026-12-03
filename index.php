@@ -3,10 +3,6 @@
 
 
 
-$index = $_GET["index"];
-
-
-
 
 ?>
 
@@ -18,11 +14,10 @@ $index = $_GET["index"];
     <title>Document</title>
 </head>
 <body>
-    <p>
-            <?php echo "du har valt index $index"; ?>
-
-</p>
-
+    <form method="post">
+        <input type="text">
+        <input type="password">
+        <button type="submit">logga in</button>
 
 </body>
 </html>
