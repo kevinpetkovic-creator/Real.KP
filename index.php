@@ -7,7 +7,7 @@ $inmatat_lösernord = $_GET["password"];
 $rätt_lösernord = "abc123";
 
 if(isset($_SESSION["logged_in"])) {
-    echo "du är inloggad"
+    echo "du är inloggad";
 } else {
     if(isset($_GET["password"]))
 if($inmatat_lösernord == $rätt_lösernord) {
