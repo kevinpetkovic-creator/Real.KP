@@ -1,17 +1,22 @@
 <?php
-$user = $_GET["user"];
-echo $user;
 
-if($user == 1){
-    echo "<h1> HEJ $user 1 </h1>"
+$inmatat_lösernord = $_GET["password"];
+$rätt_lösernord = "abc123";
+
+if($inmatat_lösernord == $rätt_lösernord) {
+    // loggar in användaren
+    echo "DU HAR LOGGAT IN";
+} else {
+echo "fel lösernord";
 }
 
-if($user == 2){
-    echo "<h1> HEJ $user 2 </h1>"
-}
+
 
 
 ?>
+
+
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -21,6 +26,6 @@ if($user == 2){
     <title>Document</title>
 </head>
 <body>
-    <h1> Välkommen <?php echo $namn; ?> <?php echo $namn; ?>.</h1>
+    
 </body>
 </html>
