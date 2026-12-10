@@ -10,9 +10,9 @@ if(isset($_SESSION["logged_in"])) {
     echo "du är inloggad";
 } else {
     if(isset($_GET["password"]))
-if($inmatat_lösernord == $rätt_lösernord) {
+        if($inmatat_lösernord == $rätt_lösernord) {
     // loggar in användaren
-    echo "DU HAR LOGGAT IN";
+   $_SESSION["logged_in"] = true;
 } else {
 echo "fel lösernord";
 }
