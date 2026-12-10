@@ -1,11 +1,15 @@
 <?php
 
-$namn = "kevin";
+$namn = $_GET ["name"];
 $ålder = 17;
+
+
+
+
 
 echo "Hej lol"
 
-
+if($ålder ){}
 
 ?>
 

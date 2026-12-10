@@ -1,11 +1,16 @@
 <?php
+$user = $_GET["user"];
+echo $user;
+
+if($user == 1){
+    echo "<h1> HEJ $user 1 </h1>"
+}
+
+if($user == 2){
+    echo "<h1> HEJ $user 2 </h1>"
+}
 
 
-$username = $_POST["username"];
-$password = $_POST["password"];
-
-echo $username;
-echo $password;
 ?>
 
 <!DOCTYPE html>
@@ -16,10 +21,6 @@ echo $password;
     <title>Document</title>
 </head>
 <body>
-    <form method="post">
-        <input type="text" name ="usernme" placeholder="username">
-        <input type="password" name="password" placeholder="password">
-        <button type="submit">logga in</button>
-</form>
+    <h1> Välkommen <?php echo $namn; ?> <?php echo $namn; ?>.</h1>
 </body>
 </html>
