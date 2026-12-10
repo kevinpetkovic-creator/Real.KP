@@ -3,6 +3,8 @@
 session_start();
 $correctPassword = "abc123";
 
+$message ="";
+
 if($_SERVER["REQUEST_METHOD"] == "POST") {
 $username = $_POST["username"];
 $password = $_POST["password"];
@@ -10,6 +12,9 @@ $password = $_POST["password"];
         // logga in
         $_SESSION["logged_in"] = true;
         $_SESSION["username"] = $username;
+        $message = "duloggade in";
+    } else {
+        $message = "fel lösernord";
     }
 }
 
