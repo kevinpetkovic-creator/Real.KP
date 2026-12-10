@@ -1,35 +1,21 @@
 <?php
 
 session_start();
+$correctPassword = "abc123";
 
-$namn = "";
-
-
-$inmatat_lösernord = $_GET["password"];
-$rätt_lösernord = "abc123";
+if($_SERVER["REQUEST_METHOD"] == "POST") {
+$username = $_POST["username"];
+$password = $_POST["password"];
+    if($password == $correctPassword){
+        // logga in
+        $_SESSION["logged_in"] = true;
+        $_SESSION["username"] = $username;
+    }
+}
 
 if(isset($_SESSION["logged_in"])) {
-    $namn =$_SESSION["name"];
-    echo "Välkommen $namn";
-} else {
-    $namn = $_GET["name"];
-    if(isset($_GET["password"]))
-        if($inmatat_lösernord == $rätt_lösernord) {
-    // loggar in användaren
-   $_SESSION["logged_in"] = true;
-   $_SESSION["name"] = $namn;
-} else {
-echo "fel lösernord";
+    $username = $_SESSION["username"];
 }
-else {
-    echo "vänligen skriv ditt lösernord";
-}1
-}
-
-
-
-
-
 
 ?>
 
@@ -44,6 +30,13 @@ else {
     <title>Document</title>
 </head>
 <body>
+     <?php if(!isset($_SESSION["logged_in"])): ?>
+        <h1>
+            välkommen <?php echo $username; ?>
+
+        </h1>
+        <?php endif; ?>
+
     <?php if(!isset($_SESSION["logged_in"])): ?>
         <form action="index.php" method="POST">
              <input type="text" name="username">
