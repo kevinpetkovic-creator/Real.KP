@@ -11,7 +11,7 @@ if($inmatat_lösernord == $rätt_lösernord) {
 echo "fel lösernord";
 }
 else {
-    echo "vänligen skriv ditt lösernord"
+    echo "vänligen skriv ditt lösernord";
 }
 
 
